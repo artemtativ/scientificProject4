@@ -1,0 +1,7 @@
+# Игнорируем Excel-отчет и график
+final_report.xlsx
+simple_plot.png
+
+# Игнорируем кэш Python
+__pycache__/
+*.pyc
